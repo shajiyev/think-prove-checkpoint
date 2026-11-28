@@ -216,3 +216,16 @@ is a way of working, and readers get the most from it by understanding it and gr
 Naming Anthropic Academy matches the end page, which already lists the certifications.
 **Alternatives considered:** keeping 1.1.1 (the PDF would no longer match its tag); "certifications"
 without naming Anthropic Academy; a fuller statement on 00 (no room; 00 keeps one sentence).
+
+## 2026-11-28 — Entrance animations on the website
+**Decision:** on large screens the rail slides in from the left on load, its entries one after
+another; each piece of a section (heading, lead, card, callout, table…) rises in the first time it
+comes into view, cards arriving together one after another; arrows in step diagrams draw in. All
+once, only as things appear; off for reduced motion; everything visible without JavaScript.
+**Why:** the author found the old motion invisible: whole sections faded in when their top edge
+appeared, usually before the reader reached their content. Animating each piece makes the motion
+happen where the reader is looking.
+**Alternatives considered:** a colour sweep across each heading's accented word (built, tried, and
+dropped by the author); the current rail entry gliding between sections (moves while reading);
+scroll-linked animations (move with every scroll, uneven browser support); an animation library
+such as GSAP (a dependency for a plain HTML/CSS/JS site).

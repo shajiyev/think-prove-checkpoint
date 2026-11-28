@@ -129,6 +129,14 @@ check "the phone bar has a PDF button" grep -q '<a class="bar-pdf" href="think-p
 rail_pdf_first() { awk '/<nav class="rail"/ { n = 1 } n && /think-prove-checkpoint\.pdf/ { print "pdf"; exit } n && /<ol>/ { print "list"; exit }' "$1" | grep -q pdf; }
 check "the rail's PDF button comes before the section list" rail_pdf_first "$html"
 
+echo "# things appear as they come into view"
+check "content appears piece by piece, not as whole sections" test "$(report "$html" 1280,800 reveal-targets)" -gt 100
+check "what's on screen has appeared (desktop)" test "$(report "$html" 1280,800 hidden-in-view)" = 0
+check "...and on a phone" test "$(report "$html" 375,812 hidden-in-view)" = 0
+# Hiding for animation only under .js (or inside @keyframes); the closed phone menu is the one exception.
+hidden_without_js() { grep -n 'opacity: 0' "$ROOT/site/src/web.css" | grep -v '\.js ' | grep -v '@keyframes' | grep -v 'visibility: hidden'; }
+check "nothing is hidden unless the script runs" refuses hidden_without_js
+
 echo "# link preview"
 size_is() { [ "$(sips -g pixelWidth -g pixelHeight "$1" 2>/dev/null | awk '/pixel/ { printf "%s ", $2 }')" = "$2 $3 " ]; }
 check "og.png is 1200×630" size_is "$TMP/dist/og.png" 1200 630

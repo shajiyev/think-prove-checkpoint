@@ -50,10 +50,15 @@ guide.html + project.json ──assemble.sh──▶ site/build.sh ──▶ sit
   and ☰; the name or ☰ opens the full list. Every entry scrolls smoothly to its section.
 - **New tabs:** links to other sites and the PDF open in a new tab (`site.js`), so the guide stays
   where the reader left it; the PDF opens in the browser's viewer, which has its own download button.
-- **Animations:** sections fade and rise in once when scrolled to; step diagrams (three layers,
-  the spine, red/green) reveal step by step; the hero fades in on load. `prefers-reduced-motion`
-  turns them all off. Without JavaScript everything is visible (hiding is applied only after the
-  script adds a `js` class).
+- **Animations:** only things appearing, once, never anything moving while someone reads.
+  - The hero fades in on load. On large screens (1000px+) the rail slides in from the left, then
+    its title, **Get the PDF** and section names follow one after another.
+  - Each piece of a section (label, heading, lead, card, callout, table, copy block; each card of a
+    grid and each item of a numbered list) rises in, about 0.8s, the first time it comes into view.
+    Pieces that come into view together follow one another, 90ms apart.
+  - Step diagrams (three layers, the spine, red/green): the steps rise one by one, the arrows draw in.
+  - `prefers-reduced-motion` turns them all off. Without JavaScript everything is visible (hiding is
+    applied only after the script adds a `js` class).
 - **Layout:** one column, about 760px wide; card grids two columns on desktop, one on phones; wide
   tables and code blocks scroll sideways inside their own box, never the page. No horizontal page
   scroll at 375px.
@@ -127,6 +132,9 @@ page, breaks "Chrome is the only dependency"). `site/dist` is committed like the
   `guide/build.sh` needs an absolute source path when one is given (its default is absolute).
 - Docs updated at a checkpoint change page 21's decision count: rebuild the PDF and the site
   after the docs, before the commit.
+- Headless Chrome with `--virtual-time-budget` draws no frames after load, so an
+  IntersectionObserver never fires after a scroll there (and screenshots can show stale layers).
+  The `#check` hook jumps into the guide *before* the first frame, the one frame headless draws.
 
 ## Tests
 - `tests/test_site.sh`:
@@ -141,6 +149,8 @@ page, breaks "Chrome is the only dependency"). `site/dist` is committed like the
   - One look: no colour values outside `tokens.css`.
   - Phone width: 375px (and 1280px), nothing scrolls sideways; measured inside an exact-width
     iframe; the report names the too-wide elements.
+  - Appearing: more than 100 pieces reveal on their own; after a jump into the guide nothing on
+    screen stays hidden (1280px and 375px); nothing is hidden by CSS outside `.js`.
   - Preview: `og.png` exists at 1200×630; Open Graph tags present.
   - Up to date: a fresh build equals committed `site/dist` (except the marked commit count);
     `site/dist`'s PDF is byte-identical to `guide/`'s.
@@ -169,3 +179,6 @@ shrinking went with it, as two buttons fit at 360px.
 2026-11-26 — Deployed (L7): Vercel project `think-prove-checkpoint` (team "Sabir"), production
 domain https://think-prove-checkpoint.vercel.app; every live file matched `site/dist` byte for byte.
 `site` filled in; the PDF's end page points to it (v1.1.1).
+2026-11-28 — Entrance animations (author's request): the rail slides in on large screens; each piece
+of a section reveals on its own (was: whole sections, too early to notice); arrows in step diagrams
+draw in. Tried and dropped: a colour sweep on headings' accented word.

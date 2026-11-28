@@ -7,13 +7,15 @@ _Last updated: 2026-11-28_
   cover, in the README and named on 01. Tag `v1.1` after pushing.
 - **Done (M5, L1–L6):** the website, built from the guide's own source: `project.json` holds the
   facts, `tokens.css` the look; `site/build.sh` → `site/dist/` (hero, 24 sections, navigation,
-  animations, copy buttons, link preview). 43 site + 54 guide + 24 script checks pass; a stale PDF or site fails a test.
+  animations, copy buttons, link preview). 47 site + 54 guide + 24 script checks pass; a stale PDF or site fails a test.
 - **Done (L7):** live at https://think-prove-checkpoint.vercel.app (Vercel project
   `think-prove-checkpoint`, root `site/dist`, no build; redeploys on every push to `main`). The link
   is in `project.json`, the README and the PDF's end page (v1.1.1).
 - **Done (v1.2, content):** "Habits, not a product" on Before you go (where the habits came from;
   build yours with your agent); 00 says it isn't a magic install.
-- **Next (user):** hand check v1.2; commit, push, tag `v1.2`. Then M4's LinkedIn post, with the link.
+- **Done (website):** entrance animations: the rail slides in on large screens; each piece of a
+  section appears as it comes into view; step arrows draw in.
+- **Next (user):** hand check the animations; commit, push. Then M4's LinkedIn post, with the link.
 
 ## Milestones
 ### M1 — Foundation
