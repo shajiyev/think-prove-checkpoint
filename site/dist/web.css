@@ -42,7 +42,7 @@ code {
 .card p:not(.label) { margin: 0; font-size: .95rem; }
 .card .label { margin-bottom: .5rem; }
 .card.need { margin: 0 0 28px; }
-.card.need p:not(.label) + p { margin-top: .5rem; }
+.card.need p:not(.label) + p, .card.habits p + p { margin-top: .5rem; }
 .callout { border: 1.5px solid var(--accent); background: var(--accent-soft); border-radius: 14px; padding: 20px 24px; margin: 0 0 28px; }
 .callout .label { margin-bottom: .5rem; }
 .callout p:not(.label) { margin: 0; font-size: 1.15rem; font-weight: 600; line-height: 1.45; color: var(--ink); }

@@ -51,6 +51,11 @@ echo "# readers recognise the method"
 check "the cover calls it spec-driven" grep -qF 'A small, spec-driven way' <(page "Solo dev · AI-assisted workflow")
 check "01 names spec-driven development" grep -qF '<strong>spec-driven development</strong>' <(page "01 · The problem")
 check "the README calls it spec-driven" grep -qF 'A small, spec-driven way' "$ROOT/README.md"
+echo "# readers know it's habits, not magic"
+check "00 says it isn't a magic install" grep -qF "it isn't a magic install" <(page "00 · Start here")
+check "Before you go: habits, not a product" grep -qF 'Habits, not a product' <(page "Before you go")
+check "...learned mostly from Anthropic Academy" grep -qF "(mostly Anthropic Academy's)" <(page "Before you go")
+check "...and advises building yours with your agent" grep -qF 'Build yours the same way' <(page "Before you go")
 
 echo "# facts come from project.json"
 fact() { sed -n "s/^[[:space:]]*\"$1\":[[:space:]]*\"\([^\"]*\)\".*/\1/p" "$ROOT/project.json"; }

@@ -7,6 +7,7 @@ Status: `planned` · `in progress` · `done` · `dropped`
 | Guide PDF (33 pages) | done | `specs/guide.md` | Doubles as the installer; dry run passed; author reviewed |
 | Build pipeline (HTML → PDF) | done | `specs/guide.md` | Chrome headless; self-checks overflow, page count, appendix fidelity |
 | "What you need" box (17) | done | `specs/guide.md` | Plan, install command, Git, for newcomers; 00 points to it |
+| "Habits, not a product" (Before you go) | done | `specs/guide.md` | Where the habits came from; build yours with your agent; 00 says it isn't a magic install |
 | Appendix for agents | done | `specs/guide.md` | `framework/` files verbatim, generated + verified at build |
 | Framework payload (`framework/`) | done | `specs/installer.md` | From live `~/.claude/`; agent pronouns marked for readers |
 | Install script | done | `specs/installer.md` | Backup first, never silent overwrite |

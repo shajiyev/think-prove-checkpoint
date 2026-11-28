@@ -85,7 +85,7 @@
   </div>
   <div class="callout">
     <p class="label">Before you install</p>
-    <p>It may not fit your current setup. From my own experience: other memory tools, workflow frameworks or global rules can clash with it. So the prompt asks your agent to check your setup first and tell you what conflicts, before it changes anything.</p>
+    <p>It may not fit your current setup. From my own experience: other memory tools, workflow frameworks or global rules can clash with it. So the prompt asks your agent to check your setup first and tell you what conflicts, before it changes anything. And it isn't a magic install: it works when you understand what it does and why. Read it first.</p>
   </div>
   <p class="note">The appendix at the back is written for your agent. You don't need to read it.</p>
 </section>
@@ -549,10 +549,10 @@ Find the root cause before changing anything. Add a test that reproduces it, the
   <p class="lead">The repo behind this PDF was built with the workflow it describes. Its memory is public on purpose: the roadmap, decisions, specs and plans are all in <code>docs/</code>.</p>
   <table class="t">
     <tr><th>In the repo, as of this build</th><th>Count</th></tr>
-    <tr><td>Commits, each one a checkpoint</td><td data-fact="commits">18</td></tr>
-    <tr><td>Decisions logged, with the why</td><td>29</td></tr>
+    <tr><td>Commits, each one a checkpoint</td><td data-fact="commits">19</td></tr>
+    <tr><td>Decisions logged, with the why</td><td>30</td></tr>
     <tr><td>Install / uninstall tests</td><td>24 checks</td></tr>
-    <tr><td>Guide build tests</td><td>50 checks</td></tr>
+    <tr><td>Guide build tests</td><td>54 checks</td></tr>
     <tr><td>Website build tests</td><td>43 checks</td></tr>
   </table>
   <div class="copy">
@@ -588,6 +588,7 @@ Find the root cause before changing anything. Add a test that reproduces it, the
     <div class="card"><h3>How this system grew</h3><p>I tried claude-mem and gsd-core and dropped them, kept superpowers, and turned Karpathy's plugin into rules in my global file. This guide is just the current state of that loop.</p></div>
     <div class="card"><h3>Your agent can help</h3><p>Ask it to find skills that fit how you work and explain what each would add (see 18 · Tailor or undo). It reads them first; you decide what stays.</p></div>
   </div>
+  <div class="card habits"><h3>Habits, not a product</h3><p>These are my habits with AI agents, from courses and certifications (mostly Anthropic Academy's), other people's articles and videos, and long conversations with my agent about how it works and how it understands me best. The courses gave the official picture; my agent showed it on screen.</p><p><strong>Build yours the same way:</strong> take your time and shape your workflow by talking with your agent.</p></div>
 </section>
 
 <section class="sec" id="the-end">
@@ -605,7 +606,7 @@ Find the root cause before changing anything. Add a test that reproduces it, the
     <div class="card"><p class="label">Credits</p><p>The four principles: Andrej Karpathy's observations on LLM coding, as packaged in andrej-karpathy-skills. The development skills: superpowers by Jesse Vincent. This guide combines them and adds the memory layer and the checkpoint routine.</p></div>
     <div class="card"><p class="label">About the author</p><p>I'm <strong>Sabir Hajiyev</strong>. I run work with AI agents like a project: clear specs, small tested steps, and a record of every decision. IT student at ADA University, certified by Anthropic Academy and Cisco Networking Academy. Always learning and growing.<br>More about me on <a class="link" href="https://www.linkedin.com/in/sabir-hajiyev-9948a9364/">LinkedIn</a>.</p></div>
   </div>
-  <div class="card"><p class="label">For technical readers</p><p>The repo has the same files, plus <code>scripts/install.sh</code> and <code>scripts/uninstall.sh</code> (tested against a throwaway home folder) and the build that generated this PDF. <strong>Everything is MIT licensed: use it, change it, share it.</strong></p><p class="note" style="margin-top: 3mm; font-size: 8.8pt">Version 1.1.1 · November 2026 · Latest version: <a class="link" href="https://think-prove-checkpoint.vercel.app">think-prove-checkpoint.vercel.app</a> · Files: <a class="link" href="https://github.com/shajiyev/think-prove-checkpoint">github.com/shajiyev/think-prove-checkpoint</a></p></div>
+  <div class="card"><p class="label">For technical readers</p><p>The repo has the same files, plus <code>scripts/install.sh</code> and <code>scripts/uninstall.sh</code> (tested against a throwaway home folder) and the build that generated this PDF. <strong>Everything is MIT licensed: use it, change it, share it.</strong></p><p class="note" style="margin-top: 3mm; font-size: 8.8pt">Version 1.2 · November 2026 · Latest version: <a class="link" href="https://think-prove-checkpoint.vercel.app">think-prove-checkpoint.vercel.app</a> · Files: <a class="link" href="https://github.com/shajiyev/think-prove-checkpoint">github.com/shajiyev/think-prove-checkpoint</a></p></div>
 </section>
 
 <section class="sec setup" id="set-it-up">
@@ -620,7 +621,7 @@ Find the root cause before changing anything. Add a test that reproduces it, the
 </section>
 </main>
 <footer class="site-foot">
-  <p>Version 1.1.1 · November 2026 · MIT licence · <a href="https://github.com/shajiyev/think-prove-checkpoint">github.com/shajiyev/think-prove-checkpoint</a></p>
+  <p>Version 1.2 · November 2026 · MIT licence · <a href="https://github.com/shajiyev/think-prove-checkpoint">github.com/shajiyev/think-prove-checkpoint</a></p>
 </footer>
 <script src="site.js"></script>
 </body>

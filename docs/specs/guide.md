@@ -18,7 +18,7 @@ headed "Appendix · For your agent":
 | # | Page | Content |
 |---|---|---|
 | — | Cover | Title, subtitle, author credit, big idea "Claude forgets. Git doesn't.", contents table. Kept as approved in G1, except the label "A field guide" → "A practical guide" and "strict" → "structured" in the lead; top-right label "Solo dev · AI-assisted workflow" and lead "…building software with AI agents"; "The whole idea": the tagline on its own line, then "Your agent's memory lives in plain files in your repo, not in the chat." (author's requests, 2026-11-24). Lead: "A small, spec-driven way…" (was "structured", 2026-11-26). |
-| 00 | Start here | Lead: read it like an article (nothing to install, nothing to follow); names the audience, a solo developer's workflow; setup by your agent is optional (its card points to "What you need: see 17"). Two ways to use this PDF, side by side: read it (01–21), or hand it to your AI agent with the copy-paste prompt; a **compatibility warning** (it can clash with your current setup, so the agent analyses it first); the appendix is written for the agent |
+| 00 | Start here | Lead: read it like an article (nothing to install, nothing to follow); names the audience, a solo developer's workflow; setup by your agent is optional (its card points to "What you need: see 17"). Two ways to use this PDF, side by side: read it (01–21), or hand it to your AI agent with the copy-paste prompt; a **compatibility warning** (it can clash with your current setup, so the agent analyses it first) and the reminder that it isn't a magic install (read it first); the appendix is written for the agent |
 | 01 | The problem | 4 failures: forgets between sessions · guesses silently · "done" without proof · memory you can't review; a note under "The fix" names the method, **spec-driven development** (GitHub's Spec Kit, AWS's Kiro), and what this workflow adds: the memory and the checkpoints |
 | 02 | The stack | Diagram: Principles (Karpathy) → Process (superpowers) → Memory (docs in git) |
 | 03 | Principles | Karpathy's 4 rules, credited |
@@ -40,7 +40,7 @@ headed "Appendix · For your agent":
 | 19 | Cheat sheet | Trigger words + setup / per-feature / checkpoint checklists |
 | 20 | Copy-paste prompts | Session kickoff, bug report, "checkpoint" |
 | 21 | Built with this workflow | This repo's real roadmap + decisions excerpts as evidence |
-| — | Before you go | "Never stop researching": the reader's responsibility to keep researching skills, plugins, tools and ways of working with agents; research → try → keep or cut, repeat; how this system grew; the agent can help. Unnumbered, so the cover's contents stay accurate |
+| — | Before you go | "Never stop researching": the reader's responsibility to keep researching skills, plugins, tools and ways of working with agents; research → try → keep or cut, repeat; how this system grew; the agent can help; **Habits, not a product**: where the habits came from (courses and certifications, mostly Anthropic Academy's; other people's articles and videos; conversations with the agent itself), and the advice to take your time and build your own with your agent. Unnumbered, so the cover's contents stay accurate |
 | — | Closing | The system in 5 lines · credits · about the author · "For technical readers" box: repo link, `install.sh` / `uninstall.sh`, tests |
 | A1–A2 | For your agent: instructions | Written **to the agent** (see "Agent instructions" below); two pages |
 | A3… | For your agent: the files | `global-CLAUDE.md` then the 8 templates, verbatim, generated from `framework/` at build time; as many pages as they need |
@@ -212,3 +212,4 @@ The committed PDF must read the same as a fresh build (`tests/test_guide.sh`, te
 2026-11-25 — "What you need" box on 17 (no room on 00, which points to it); install facts checked against code.claude.com/docs/en/setup.
 2026-11-26 — v1.1: "spec-driven" on the cover and in the README; 01 names spec-driven development.
 2026-11-26 — The end page's "Latest version" is the website (`{{latest}}`), with the repo beside it; v1.1.1.
+2026-11-28 — v1.2: "Habits, not a product" card on Before you go; 00's warning adds "it isn't a magic install".

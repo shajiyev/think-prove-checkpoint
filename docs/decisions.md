@@ -204,3 +204,15 @@ via `{{latest}}`, which falls back to the repo while `site` is empty. A1 keeps t
 has the newest version. Agents reading A1 need the raw files, which only the repo has. A patch number
 keeps every tag matching what's in it for a change that adds a link but no content.
 **Alternatives considered:** keeping 1.1 (the PDF would differ from the v1.1 tag); 1.2.
+
+## 2026-11-28 — Habits, not a product
+**Decision:** "Before you go" gets a card, **Habits, not a product**: the workflow is the author's
+habits, from courses and certifications (mostly Anthropic Academy's), other people's articles and
+videos, and long conversations with the agent itself; build your own, taking your time, with your
+agent. 00's "Before you install" adds "it
+isn't a magic install … Read it first." The LinkedIn post says the same. Released as v1.2.
+**Why:** the author's request. "Hand it to your agent" can read as a one-click product; the guide
+is a way of working, and readers get the most from it by understanding it and growing their own.
+Naming Anthropic Academy matches the end page, which already lists the certifications.
+**Alternatives considered:** keeping 1.1.1 (the PDF would no longer match its tag); "certifications"
+without naming Anthropic Academy; a fuller statement on 00 (no room; 00 keeps one sentence).
