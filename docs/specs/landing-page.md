@@ -87,7 +87,7 @@ root directory `site/dist`, framework none, no build or install command, output 
 
 **Visitor analytics (2026-12-01):** Vercel Web Analytics (enabled in the dashboard; cookieless).
 The page loads `/_vercel/insights/script.js` (one `defer` tag in the head, no npm package); visitors
-and page views are read in the dashboard or through Vercel's API. PDF downloads are not counted yet.
+and page views are read in the dashboard or through Vercel's API.
 
 ## Out of scope
 - Building on Vercel (its shallow clone would also miscount page 21's commits).
@@ -190,4 +190,4 @@ domain https://think-prove-checkpoint.vercel.app; every live file matched `site/
 of a section reveals on its own (was: whole sections, too early to notice); arrows in step diagrams
 draw in. Tried and dropped: a colour sweep on headings' accented word.
 2026-12-01 — Vercel Web Analytics (author's request: how many people visit). One script tag; no
-history before this date. A download counter on **Get the PDF** is a separate, later feature.
+history before this date. Checked live after deploy: the script loads and a visit is counted.

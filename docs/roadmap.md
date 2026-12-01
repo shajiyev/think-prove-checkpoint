@@ -20,10 +20,8 @@ _Last updated: 2026-12-01_
 - **Done (M4, 2026-12-01):** v1.2.1 tagged; the repo has its GitHub description and topics; the
   LinkedIn post is live, with the site and repo links and the poster "Same Agent · Different Habits".
   **All milestones are complete.**
-- **Done (analytics, 2026-12-01):** Vercel Web Analytics on; the site loads its script. Counting
-  starts with the first deploy after this commit; no earlier visitor data exists.
-- **Next:** after the push, check the script loads live and a visit shows in the dashboard. Then,
-  if wanted, a download counter on **Get the PDF** (brainstorm first).
+- **Done (analytics, 2026-12-01):** Vercel Web Analytics on; the site loads its script. Checked
+  live: the script loads and visits are counted. No visitor data exists before 2026-12-01.
 - **Next (optional):** a review of the website against the PDF; a LinkedIn carousel teaser
   (`docs/features.md`).
 
