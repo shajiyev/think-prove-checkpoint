@@ -17,8 +17,11 @@ _Last updated: 2026-12-01_
   section appears as it comes into view; step arrows draw in.
 - **Done (pre-launch review, v1.2.1):** repo, PDF (all 33 pages), live site, links, privacy and
   framework sync checked; page 01 says "With structure"; README fixes.
-- **Next (user):** commit, push, tag `v1.2.1`; add the repo's GitHub description; then M4's
-  LinkedIn post (poster: "Same Agent · Different Habits").
+- **Done (M4, 2026-12-01):** v1.2.1 tagged; the repo has its GitHub description and topics; the
+  LinkedIn post is live, with the site and repo links and the poster "Same Agent · Different Habits".
+  **All milestones are complete.**
+- **Next (optional):** a review of the website against the PDF; a LinkedIn carousel teaser
+  (`docs/features.md`).
 
 ## Milestones
 ### M1 — Foundation
@@ -41,7 +44,7 @@ _Last updated: 2026-12-01_
 - [x] User creates the GitHub repo and pushes
 - [x] Repo link added to the PDF; final build
 - [x] User makes the repo public (v1.0 tagged)
-- [ ] LinkedIn post (after M5, with the website link). Include: "It's a short read on how I work
+- [x] LinkedIn post (after M5, with the website link). Include: "It's a short read on how I work
   with Claude Code. If you like it, your agent can set it up for you." Name the method:
   spec-driven development (with the memory layer and checkpoints on top).
 
