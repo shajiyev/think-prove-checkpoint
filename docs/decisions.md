@@ -240,3 +240,18 @@ Co-Authored-By line (one commit doesn't), and the technical section names `site/
 it offers is structure, not this exact workflow. A new patch number keeps the PDF matching its tag.
 **Alternatives considered:** keeping the label in the guide and changing only the poster
 (inconsistent); keeping 1.2 (the PDF would differ from the v1.2 tag).
+
+## 2026-12-01 — Vercel Web Analytics on the website
+**Decision:** turn on Vercel Web Analytics and load its script with one tag
+(`<script defer src="/_vercel/insights/script.js">`) in `site/src/index.html`. Analytics leaves
+"Out of scope" in the landing-page spec. A download counter on **Get the PDF** is deferred to its own
+brainstorm.
+**Why:** the author wants to know how many people visit after the LinkedIn launch. Nothing was being
+counted (GitHub's traffic page sees only the repo, not the site). Vercel already hosts the site, its
+analytics uses no cookies (no consent banner), and the plain tag needs no package or build step. The
+tag's path is the one `@vercel/analytics` (v2.0.1) injects; `window.va` is only needed for custom
+events, which we don't send.
+**Alternatives considered:** the `@vercel/analytics` npm package (adds Node to a no-dependency site);
+a third-party analytics service (another dependency, visitors' data sent elsewhere); counting the
+PDF with Vercel custom events (the count can't be read by the page without a secret token, so a
+public counter needs its own small backend).

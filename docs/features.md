@@ -16,4 +16,6 @@ Status: `planned` · `in progress` · `done` · `dropped`
 | Project facts (`project.json`) | done | `specs/landing-page.md` | Version, date, links filled into PDF and site; README checked by tests |
 | Shared design tokens | done | `specs/landing-page.md` | `guide/src/tokens.css`, used by print and web |
 | Website (landing page) | done | `specs/landing-page.md` | Live at think-prove-checkpoint.vercel.app; redeploys on push; entrance animations (rail, per-piece reveals) |
+| Visitor analytics | done | `specs/landing-page.md` | Vercel Web Analytics, cookieless; counting from 2026-12-01 |
+| Download counter on **Get the PDF** | planned | — | Needs storage + a small function; brainstorm first |
 | LinkedIn carousel teaser | dropped (for now) | — | Possible later, separately |

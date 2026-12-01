@@ -5,7 +5,7 @@
 `guide/src/guide.html` and served by Vercel as static files. Spec: `docs/specs/landing-page.md`.
 
 ## Key dirs & files
-- `site/src/index.html` — template: head and preview tags, navigation shell, hero buttons,
+- `site/src/index.html` — template: head, preview tags and the Web Analytics script, navigation shell, hero buttons,
   "Set it up", footer; markers `<!-- hero -->`, `<!-- nav -->`, `<!-- sections -->`
 - `site/src/web.css` — screen layout and look; `@import`s `tokens.css`
 - `site/src/site.js` — per-piece reveals, current section, progress, phone menu, copy buttons; `#check` test hook
@@ -34,5 +34,6 @@
 
 ## Run & test
 - Run: `guide/build.sh && site/build.sh`, then `open site/dist/index.html`
-- Live: https://think-prove-checkpoint.vercel.app (Vercel redeploys on every push to `main`)
+- Live: https://think-prove-checkpoint.vercel.app (Vercel redeploys on every push to `main`);
+  visitors in Vercel's Web Analytics (dashboard → Analytics)
 - Test: `tests/test_site.sh`

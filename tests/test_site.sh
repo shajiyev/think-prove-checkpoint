@@ -69,6 +69,7 @@ check "page 21 counts the site tests" grep -q "<td>$(grep -cE '^[[:space:]]*chec
 check "ships the committed PDF" cmp -s "$TMP/dist/think-prove-checkpoint.pdf" "$ROOT/guide/think-prove-checkpoint.pdf"
 check "ships the fonts" test -f "$TMP/dist/fonts/inter-latin-400-normal.woff2"
 check "ships tokens, styles and script" test -f "$TMP/dist/tokens.css" -a -f "$TMP/dist/web.css" -a -f "$TMP/dist/site.js"
+check "loads Vercel Web Analytics" grep -qF '<script defer src="/_vercel/insights/script.js"></script>' "$html"
 
 echo "# the build refuses bad input"
 fixture nameless "" "<p>x</p>"

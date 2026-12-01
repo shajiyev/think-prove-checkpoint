@@ -85,11 +85,15 @@ section name, a duplicate section anchor, or a missing PDF.
 root directory `site/dist`, framework none, no build or install command, output `.`. Every push to
 `main` redeploys it. Public address: https://think-prove-checkpoint.vercel.app (in `project.json`).
 
+**Visitor analytics (2026-12-01):** Vercel Web Analytics (enabled in the dashboard; cookieless).
+The page loads `/_vercel/insights/script.js` (one `defer` tag in the head, no npm package); visitors
+and page views are read in the dashboard or through Vercel's API. PDF downloads are not counted yet.
+
 ## Out of scope
 - Building on Vercel (its shallow clone would also miscount page 21's commits).
 - Generating the README, or shared text blocks between README and guide.
 - The appendix on the site (the PDF and the GitHub files cover it).
-- Dark mode, search, analytics (tokens make dark mode cheap to add later).
+- Dark mode and search (tokens make dark mode cheap to add later).
 - Rewording the guide for the web.
 - Any site framework or package manager; plain HTML, CSS, JS, bash.
 
@@ -104,7 +108,7 @@ page, breaks "Chrome is the only dependency"). `site/dist` is committed like the
 - `project.json` — the facts (version, release date, repo, LinkedIn, site URL)
 - `guide/src/tokens.css` — fonts + colour/font tokens shared by print and web
 - `guide/assemble.sh` — fills facts and page 21 counts; expands the appendix
-- `site/src/index.html` — page template: head, navigation shell, hero buttons, "Set it up",
+- `site/src/index.html` — page template: head (incl. the Web Analytics tag), navigation shell, hero buttons, "Set it up",
   footer; markers `<!-- hero -->`, `<!-- nav -->`, `<!-- sections -->` take the guide's content
 - `site/src/web.css`, `site/src/site.js` — screen layout and look; behaviour
 - `site/build.sh` — builds and checks `site/dist/`
@@ -132,6 +136,8 @@ page, breaks "Chrome is the only dependency"). `site/dist` is committed like the
   `guide/build.sh` needs an absolute source path when one is given (its default is absolute).
 - Docs updated at a checkpoint change page 21's decision count: rebuild the PDF and the site
   after the docs, before the commit.
+- `/_vercel/insights/script.js` exists only on Vercel, and only in deployments made after Web
+  Analytics was enabled; opened locally (`file://`) the tag fails quietly, which is harmless.
 - Headless Chrome with `--virtual-time-budget` draws no frames after load, so an
   IntersectionObserver never fires after a scroll there (and screenshots can show stale layers).
   The `#check` hook jumps into the guide *before* the first frame, the one frame headless draws.
@@ -151,6 +157,7 @@ page, breaks "Chrome is the only dependency"). `site/dist` is committed like the
     iframe; the report names the too-wide elements.
   - Appearing: more than 100 pieces reveal on their own; after a jump into the guide nothing on
     screen stays hidden (1280px and 375px); nothing is hidden by CSS outside `.js`.
+  - Analytics: the page loads `/_vercel/insights/script.js`.
   - Preview: `og.png` exists at 1200×630; Open Graph tags present.
   - Up to date: a fresh build equals committed `site/dist` (except the marked commit count);
     `site/dist`'s PDF is byte-identical to `guide/`'s.
@@ -182,3 +189,5 @@ domain https://think-prove-checkpoint.vercel.app; every live file matched `site/
 2026-11-28 — Entrance animations (author's request): the rail slides in on large screens; each piece
 of a section reveals on its own (was: whole sections, too early to notice); arrows in step diagrams
 draw in. Tried and dropped: a colour sweep on headings' accented word.
+2026-12-01 — Vercel Web Analytics (author's request: how many people visit). One script tag; no
+history before this date. A download counter on **Get the PDF** is a separate, later feature.
