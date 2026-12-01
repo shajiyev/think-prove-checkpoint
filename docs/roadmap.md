@@ -1,7 +1,7 @@
 # Roadmap
 
 ## Current status
-_Last updated: 2026-11-28_
+_Last updated: 2026-12-01_
 - **Done:** M1–M3 (design, installer, 33-page guide); v1.0 tagged, repo public.
 - **Done (v1.1, content):** read-first lead on 00; "What you need" on 17; "spec-driven" on the
   cover, in the README and named on 01. Tag `v1.1` after pushing.
@@ -15,7 +15,10 @@ _Last updated: 2026-11-28_
   build yours with your agent); 00 says it isn't a magic install.
 - **Done (website):** entrance animations: the rail slides in on large screens; each piece of a
   section appears as it comes into view; step arrows draw in.
-- **Next (user):** hand check the animations; commit, push. Then M4's LinkedIn post, with the link.
+- **Done (pre-launch review, v1.2.1):** repo, PDF (all 33 pages), live site, links, privacy and
+  framework sync checked; page 01 says "With structure"; README fixes.
+- **Next (user):** commit, push, tag `v1.2.1`; add the repo's GitHub description; then M4's
+  LinkedIn post (poster: "Same Agent · Different Habits").
 
 ## Milestones
 ### M1 — Foundation

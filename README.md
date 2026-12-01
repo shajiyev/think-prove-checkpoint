@@ -1,14 +1,14 @@
-# Think · Prove · Checkpoint
+<h1 align="center">Think · Prove · Checkpoint</h1>
 
-**Claude forgets. Git doesn't.** A small, spec-driven way of building software with AI agents, for
-solo developers: principles that stop the guessing, skills that demand proof, and project memory
-that lives in git, where you can read it, review it and roll it back.
+A small, spec-driven way of building software with AI agents, for solo developers: principles that
+stop the guessing, skills that demand proof, and project memory that lives in git, where you can
+read it, review it and roll it back.
 
 ### **[Download the practical guide (PDF)](guide/think-prove-checkpoint.pdf)**
 
 **Read it online:** https://think-prove-checkpoint.vercel.app
 
-Version 1.2 · November 2026 · MIT licence
+Version 1.2.1 · December 2026 · MIT licence
 
 ## Sound familiar?
 - You stay in one session for days, afraid that a new one means starting over.
@@ -81,7 +81,7 @@ first spec to the final PDF. Every step is public:
 - The [commit history](https://github.com/shajiyev/think-prove-checkpoint/commits/main): one
   commit per checkpoint, prepared by the agent and made by me
 
-Every commit ends with `Co-Authored-By: Claude …` because Claude Code helped build this repo. It's
+Commits end with `Co-Authored-By: Claude …` because Claude Code helped build this repo. It's
 Claude Code's default, not part of this workflow. Want your commits in another style? Just tell
 your agent, for example: *"Leave the Co-Authored-By line out of my commits, and save that in my
 CLAUDE.md."*
@@ -89,12 +89,15 @@ CLAUDE.md."*
 ## For technical readers
 This repo has the same files as the guide's appendix (`framework/`), plus
 `scripts/install.sh` and `scripts/uninstall.sh` for Claude Code (they back up first, and are
-tested against a throwaway home folder), and the build that generated the PDF (`guide/`).
-The project's own memory starts at [`CLAUDE.md`](CLAUDE.md).
+tested against a throwaway home folder), the build that generated the PDF (`guide/`), and the
+website built from the same source (`site/`). The project's own memory starts at
+[`CLAUDE.md`](CLAUDE.md).
 
 - `guide/build.sh` builds the PDF and fails on any page overflow, page-count mismatch, or
   appendix file that doesn't match its source byte for byte.
-- `tests/test_guide.sh` and `tests/test_scripts.sh` run the build and installer tests.
+- `site/build.sh` builds the website from the guide's source into `site/dist/`, which Vercel serves.
+- `tests/test_scripts.sh`, `tests/test_guide.sh` and `tests/test_site.sh` run the installer,
+  guide and website tests.
 
 ### Prefer to install it by hand? (Claude Code, macOS / Linux)
 > **Recommended: use the agent approach instead.** Hand the PDF to your agent (see

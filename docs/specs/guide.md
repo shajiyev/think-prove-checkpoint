@@ -213,3 +213,4 @@ The committed PDF must read the same as a fresh build (`tests/test_guide.sh`, te
 2026-11-26 — v1.1: "spec-driven" on the cover and in the README; 01 names spec-driven development.
 2026-11-26 — The end page's "Latest version" is the website (`{{latest}}`), with the repo beside it; v1.1.1.
 2026-11-28 — v1.2: "Habits, not a product" card on Before you go; 00's warning adds "it isn't a magic install".
+2026-12-01 — v1.2.1: page 01's table says "With structure" (was "With this workflow").

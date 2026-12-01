@@ -229,3 +229,14 @@ happen where the reader is looking.
 dropped by the author); the current rail entry gliding between sections (moves while reading);
 scroll-linked animations (move with every scroll, uneven browser support); an animation library
 such as GSAP (a dependency for a plain HTML/CSS/JS site).
+
+## 2026-12-01 — "With structure", not "With this workflow"
+**Decision:** page 01's comparison table heads its second column **With structure** (was "With
+this workflow"), matching "Without structure" and the LinkedIn poster. Released as **v1.2.1**
+(December 2026), with README fixes found in the pre-launch review: "Commits end with" the
+Co-Authored-By line (one commit doesn't), and the technical section names `site/` and
+`tests/test_site.sh`; the README's title is centred and no longer repeats the tagline.
+**Why:** the guide asks readers to build their own workflow ("Habits, not a product"), so the fix
+it offers is structure, not this exact workflow. A new patch number keeps the PDF matching its tag.
+**Alternatives considered:** keeping the label in the guide and changing only the poster
+(inconsistent); keeping 1.2 (the PDF would differ from the v1.2 tag).
